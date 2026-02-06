@@ -1,0 +1,6 @@
+train/
+test/
+faceenv/
+*.h5
+__pycache__/
+
