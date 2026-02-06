@@ -97,4 +97,4 @@ Press **q** to close the webcam window.
 ---
 
 ## 👨‍💻 Author
-Built as part of Machine Learning & Computer Vision learning journey for internship preparation.
+Pranav
